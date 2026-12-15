@@ -1,0 +1,329 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F6F7F2;
+    color: #1A241E;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Thanh điều hướng phía trên */
+.thanh-dau {
+    background-color: #F6F7F2;
+    border-bottom: 1px solid #E2E6DC;
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+/* Khung căn giữa nội dung */
+.khung-giua {
+    width: 1000px;
+    margin-top: 0px;
+    margin-right: auto;
+    margin-bottom: 0px;
+    margin-left: auto;
+}
+
+.bang-bo-cuc {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ten-thuong-hieu {
+    font-weight: bold;
+    font-size: 14px;
+    color: #164A32;
+}
+
+.menu-link {
+    text-align: center;
+}
+
+.menu-link a {
+    color: #4A524D;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 26px;
+}
+
+.menu-link a:hover {
+    color: #164A32;
+    text-decoration: underline;
+}
+
+.o-phai {
+    text-align: right;
+}
+
+.nhan-nam {
+    font-size: 11px;
+    color: #5E6661;
+    background-color: #FFFFFF;
+    border: 1px solid #DFE4D8;
+    border-radius: 16px;
+    padding-top: 6px;
+    padding-right: 14px;
+    padding-bottom: 6px;
+    padding-left: 14px;
+}
+
+/* Phần đầu phòng */
+.dau-phong {
+    background-color: #F6F7F2;
+    border-bottom: 1px solid #E2E6DC;
+    padding-top: 28px;
+    padding-bottom: 36px;
+}
+
+.duong-dan {
+    font-size: 11px;
+    color: #7A827D;
+    margin-bottom: 22px;
+}
+
+.duong-dan a {
+    color: #7A827D;
+    text-decoration: none;
+}
+
+.duong-dan a:hover {
+    text-decoration: underline;
+}
+
+.dau-phong-trai {
+    width: 720px;
+}
+
+.ma-muc {
+    font-size: 11px;
+    color: #7A827D;
+    margin-bottom: 8px;
+}
+
+.tieu-de-lon {
+    font-size: 48px;
+    font-weight: bold;
+    color: #141A16;
+    margin-top: 0px;
+    margin-bottom: 12px;
+}
+
+.mo-ta-dau {
+    font-size: 14px;
+    color: #5E6661;
+    line-height: 1.55;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.dau-phong-phai {
+    font-size: 46px;
+    font-weight: bold;
+    color: #DCE3D6;
+    text-align: right;
+}
+
+/* Khung trích dẫn của phòng */
+.khu-trich-dan {
+    background-color: #F2F4EC;
+    border-bottom: 1px solid #E2E6DC;
+    text-align: center;
+    padding-top: 34px;
+    padding-right: 40px;
+    padding-bottom: 34px;
+    padding-left: 40px;
+}
+
+.nhan-trich-dan {
+    font-size: 11px;
+    color: #7A827D;
+    margin-bottom: 14px;
+}
+
+.cau-trich-dan {
+    font-size: 26px;
+    color: #2B332E;
+    line-height: 1.35;
+    margin-top: 0px;
+    margin-bottom: 14px;
+}
+
+.tac-gia-trich-dan {
+    font-size: 11px;
+    color: #7A827D;
+    margin-top: 0px;
+    margin-bottom: 14px;
+}
+
+.loi-nhan-trich-dan {
+    font-size: 12px;
+    color: #6A726D;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+/* Khu vực trưng bày 3 bức tranh thẳng hàng */
+.khu-tranh {
+    background-color: #EBF0E4;
+    padding-top: 40px;
+    padding-bottom: 48px;
+}
+
+.cot-trai {
+    width: 320px;
+    padding-right: 20px;
+}
+
+.cot-giua {
+    width: 320px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.cot-phai {
+    width: 320px;
+    padding-left: 20px;
+}
+
+.the-tranh {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE3D4;
+    border-radius: 8px;
+    padding-top: 14px;
+    padding-right: 14px;
+    padding-bottom: 16px;
+    padding-left: 14px;
+}
+
+.anh-tranh {
+    display: block;
+    width: 280px;
+    height: 195px;
+    border: 1px solid #E2E6DC;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+.ten-tranh {
+    font-size: 18px;
+    font-weight: bold;
+    color: #141A16;
+    margin-top: 0px;
+    margin-bottom: 6px;
+}
+
+.thong-tin-tranh {
+    font-size: 11px;
+    color: #7A827D;
+    margin-top: 0px;
+    margin-bottom: 14px;
+}
+
+.nut-cau-chuyen {
+    display: inline-block;
+    background-color: #EBF0E4;
+    color: #164A32;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    padding-top: 8px;
+    padding-right: 14px;
+    padding-bottom: 8px;
+    padding-left: 14px;
+    border: 1px solid #C9D6BE;
+    border-radius: 16px;
+}
+
+.nut-cau-chuyen:hover {
+    background-color: #164A32;
+    color: #FFFFFF;
+}
+
+/* Khung xem câu chuyện */
+.khu-cau-chuyen {
+    background-color: #F6F7F2;
+    padding-top: 32px;
+    padding-bottom: 48px;
+}
+
+.khung-cau-chuyen {
+    background-color: #F7F8F3;
+    border: 1px solid #DCE3D4;
+    border-radius: 10px;
+    padding-top: 24px;
+    padding-right: 24px;
+    padding-bottom: 24px;
+    padding-left: 24px;
+    margin-bottom: 24px;
+}
+
+.o-anh-chuyen {
+    width: 400px;
+    padding-right: 24px;
+}
+
+.khung-anh-chuyen {
+    background-color: #E3EAD9;
+    border-radius: 8px;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+}
+
+.anh-chuyen {
+    display: block;
+    width: 354px;
+    height: 230px;
+    background-color: #FFFFFF;
+    border: 3px solid #FFFFFF;
+    border-radius: 6px;
+}
+
+.nhan-chuyen {
+    font-size: 11px;
+    color: #7A827D;
+}
+
+.nut-quay-lai {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #141A16;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    padding-top: 6px;
+    padding-right: 12px;
+    padding-bottom: 6px;
+    padding-left: 12px;
+    border: 1px solid #D5DDD0;
+    border-radius: 14px;
+}
+
+.nut-quay-lai:hover {
+    border-color: #164A32;
+    color: #164A32;
+}
+
+.tieu-de-chuyen {
+    font-size: 32px;
+    font-weight: bold;
+    color: #141A16;
+    line-height: 1.15;
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+.chi-tiet-chuyen {
+    font-size: 11px;
+    color: #7A827D;
+    margin-top: 0px;
+    margin-bottom: 16px;
+}
+
+.noi-dung-chuyen {
+    font-size: 14px;
+    color: #4A524D;
+    line-height: 1.6;
+    margin-top: 0px;
+    margin-bottom: 18px;
+}

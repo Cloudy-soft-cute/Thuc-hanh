@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Lưu bút - Pixel Gallery</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #F6F7F2;
+            color: #1A241E;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        /* Thanh điều hướng phía trên */
+        .thanh-dau {
+            background-color: #F6F7F2;
+            border-bottom: 1px solid #E2E6DC;
+            padding-top: 16px;
+            padding-bottom: 16px;
+        }
+
+        /* Khung căn giữa nội dung */
+        .khung-giua {
+            width: 1000px;
+            margin-top: 0px;
+            margin-right: auto;
+            margin-bottom: 0px;
+            margin-left: auto;
+        }
+
+        .bang-bo-cuc {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .ten-thuong-hieu {
+            font-weight: bold;
+            font-size: 14px;
+            color: #164A32;
+        }
+
+        .menu-link {
+            text-align: center;
+        }
+
+        .menu-link a {
+            color: #4A524D;
+            text-decoration: none;
+            font-size: 13px;
+            margin-right: 26px;
+        }
+
+        .menu-link a:hover {
+            color: #164A32;
+            text-decoration: underline;
+        }
+
+        .o-phai {
+            text-align: right;
+        }
+
+        .nhan-nam {
+            font-size: 11px;
+            color: #5E6661;
+            background-color: #FFFFFF;
+            border: 1px solid #DFE4D8;
+            border-radius: 16px;
+            padding-top: 6px;
+            padding-right: 14px;
+            padding-bottom: 6px;
+            padding-left: 14px;
+        }
+
+        /* Phần đầu trang lưu bút */
+        .dau-luu-but {
+            background-color: #F6F7F2;
+            border-bottom: 1px solid #E2E6DC;
+            padding-top: 28px;
+            padding-bottom: 36px;
+        }
+
+        .duong-dan {
+            font-size: 11px;
+            color: #7A827D;
+            margin-bottom: 22px;
+        }
+
+        .duong-dan a {
+            color: #7A827D;
+            text-decoration: none;
+        }
+
+        .duong-dan a:hover {
+            text-decoration: underline;
+        }
+
+        .ma-muc {
+            font-size: 11px;
+            color: #7A827D;
+            margin-bottom: 8px;
+        }
+
+        .tieu-de-lon {
+            font-size: 46px;
+            font-weight: bold;
+            color: #141A16;
+            margin-top: 0px;
+            margin-bottom: 12px;
+        }
+
+        .mo-ta-dau {
+            font-size: 14px;
+            color: #5E6661;
+            line-height: 1.55;
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+
+        /* Khu vực biểu mẫu lưu bút */
+        .khu-luu-but {
+            background-color: #EBF0E4;
+            padding-top: 40px;
+            padding-bottom: 56px;
+        }
+
+        .khung-bieu-mau {
+            background-color: #FFFFFF;
+            border: 1px solid #DCE3D4;
+            border-radius: 10px;
+            padding-top: 28px;
+            padding-right: 32px;
+            padding-bottom: 32px;
+            padding-left: 32px;
+        }
+
+        .tieu-de-bieu-mau {
+            font-size: 24px;
+            font-weight: bold;
+            color: #141A16;
+            margin-top: 0px;
+            margin-bottom: 8px;
+        }
+
+        .mo-ta-bieu-mau {
+            font-size: 14px;
+            color: #5E6661;
+            margin-top: 0px;
+            margin-bottom: 24px;
+        }
+
+        .o-nhap {
+            margin-bottom: 18px;
+        }
+
+        .nhan-nhap {
+            display: block;
+            font-size: 13px;
+            font-weight: bold;
+            color: #1A241E;
+            margin-bottom: 8px;
+        }
+
+        .nhap-chu {
+            width: 440px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            color: #1A241E;
+            background-color: #F6F7F2;
+            border: 1px solid #CFD8C5;
+            border-radius: 6px;
+            padding-top: 10px;
+            padding-right: 12px;
+            padding-bottom: 10px;
+            padding-left: 12px;
+        }
+
+        .nhap-chon {
+            width: 466px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            color: #1A241E;
+            background-color: #F6F7F2;
+            border: 1px solid #CFD8C5;
+            border-radius: 6px;
+            padding-top: 10px;
+            padding-right: 12px;
+            padding-bottom: 10px;
+            padding-left: 12px;
+        }
+
+        .nhap-doan {
+            width: 908px;
+            height: 120px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            color: #1A241E;
+            background-color: #F6F7F2;
+            border: 1px solid #CFD8C5;
+            border-radius: 6px;
+            padding-top: 10px;
+            padding-right: 12px;
+            padding-bottom: 10px;
+            padding-left: 12px;
+        }
+
+        .nut-gui {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            font-weight: bold;
+            color: #FFFFFF;
+            background-color: #164A32;
+            border: 1px solid #164A32;
+            border-radius: 6px;
+            padding-top: 11px;
+            padding-right: 22px;
+            padding-bottom: 11px;
+            padding-left: 22px;
+        }
+
+        .nut-gui:hover {
+            background-color: #1E6343;
+        }
+
+        /* Chân trang */
+        .chan-trang {
+            background-color: #F6F7F2;
+            border-top: 1px solid #E2E6DC;
+            padding-top: 18px;
+            padding-bottom: 18px;
+            font-size: 12px;
+            color: #6A726D;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="thanh-dau">
+        <div class="khung-giua">
+            <table class="bang-bo-cuc">
+                <tr>
+                    <td class="ten-thuong-hieu">PIXEL GALLERY</td>
+                    <td class="menu-link">
+                        <a href="index.html">Sảnh chính</a>
+                        <a href="trien-lam.html">Triển lãm</a>
+                        <a href="luu-but.html">Lưu bút</a>
+                    </td>
+                    <td class="o-phai">
+                        <span class="nhan-nam">DIGITAL ART MUSEUM &middot; 2026</span>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="dau-luu-but">
+        <div class="khung-giua">
+            <div class="duong-dan">
+                <a href="index.html">SẢNH CHÍNH</a> / LƯU BÚT
+            </div>
+            <div class="ma-muc">03 / VISITOR GUESTBOOK</div>
+            <h1 class="tieu-de-lon">Sổ lưu bút</h1>
+            <p class="mo-ta-dau">
+                Mỗi góc nhìn đều góp phần tạo nên ý nghĩa của triển lãm. Hãy để lại tên, tác phẩm bạn yêu thích và cảm nhận sau chuyến tham quan.
+            </p>
+        </div>
+    </div>
+
+    <div class="khu-luu-but">
+        <div class="khung-giua">
+            <div class="khung-bieu-mau">
+                <h2 class="tieu-de-bieu-mau">Để lại lời cảm nhận</h2>
+                <p class="mo-ta-bieu-mau">Điền thông tin bên dưới để chia sẻ suy nghĩ của bạn về các tác phẩm trong Pixel Gallery.</p>
+
+                <form action="luu-but.html" method="get">
+                    <table class="bang-bo-cuc">
+                        <tr>
+                            <td style="width: 480px;">
+                                <div class="o-nhap">
+                                    <label for="visitor-name" class="nhan-nhap">Tên của bạn</label>
+                                    <input type="text" id="visitor-name" name="visitor_name" class="nhap-chu">
+                                </div>
+                            </td>
+                            <td>
+                                <div class="o-nhap">
+                                    <label for="favorite-art" class="nhan-nhap">Tác phẩm yêu thích</label>
+                                    <select id="favorite-art" name="favorite_art" class="nhap-chon">
+                                        <option value="">-- Chọn tác phẩm --</option>
+                                        <option value="Khu rung thuc giac">Khu rừng thức giấc (Phòng Thiên Nhiên)</option>
+                                        <option value="Sac xanh tinh lang">Sắc xanh tĩnh lặng (Phòng Thiên Nhiên)</option>
+                                        <option value="Anh sang trong vuon">Ánh sáng trong vườn (Phòng Thiên Nhiên)</option>
+                                        <option value="Thanh pho sau anh neon">Thành phố sau ánh neon (Phòng Cyberpunk)</option>
+                                        <option value="Tin hieu trong dem">Tín hiệu trong đêm (Phòng Cyberpunk)</option>
+                                        <option value="Nhip song ky thuat so">Nhịp sống kỹ thuật số (Phòng Cyberpunk)</option>
+                                        <option value="Manh ghep ngay xua">Mảnh ghép ngày xưa (Phòng Ký Ức Tuổi Thơ)</option>
+                                        <option value="Buoi chieu mua he">Buổi chiều mùa hè (Phòng Ký Ức Tuổi Thơ)</option>
+                                        <option value="Goc nho than quen">Góc nhỏ thân quen (Phòng Ký Ức Tuổi Thơ)</option>
+                                    </select>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <div class="o-nhap">
+                        <label for="visitor-comment" class="nhan-nhap">Cảm nhận của bạn</label>
+                        <textarea id="visitor-comment" name="visitor_comment" class="nhap-doan"></textarea>
+                    </div>
+
+                    <div>
+                        <input type="submit" value="Gửi lưu bút" class="nut-gui">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="chan-trang">
+        <div class="khung-giua">
+            <table class="bang-bo-cuc">
+                <tr>
+                    <td>PIXEL GALLERY - Không gian nghệ thuật số</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
