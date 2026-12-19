@@ -12,7 +12,6 @@
             padding: 0px;
         }
 
-        /* Thanh điều hướng phía trên */
         .thanh-dau {
             background-color: #F6F7F2;
             border-bottom: 1px solid #E2E6DC;
@@ -20,7 +19,6 @@
             padding-bottom: 16px;
         }
 
-        /* Khung căn giữa nội dung */
         .khung-giua {
             width: 1000px;
             margin-top: 0px;
@@ -68,7 +66,6 @@
             padding-left: 14px;
         }
 
-        /* Khu vực triển lãm */
         .khu-trien-lam {
             padding-top: 56px;
             padding-bottom: 64px;
@@ -99,7 +96,6 @@
             line-height: 1.55;
         }
 
-        /* 3 thẻ phòng trưng bày */
         .the-phong {
             background-color: #FFFFFF;
             border: 1px solid #DCE3D4;
@@ -142,17 +138,24 @@
             color: #6A726D;
         }
 
-        .nut-mui-ten {
-            color: #164A32;
+        .nut-xem-phong {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
             font-weight: bold;
-            text-decoration: none;
+            color: #FFFFFF;
+            background-color: #164A32;
+            border: 1px solid #164A32;
+            border-radius: 14px;
+            padding-top: 6px;
+            padding-right: 12px;
+            padding-bottom: 6px;
+            padding-left: 12px;
         }
 
-        .nut-mui-ten:hover {
-            text-decoration: underline;
+        .nut-xem-phong:hover {
+            background-color: #1E6343;
         }
 
-        /* Dải thông điệp cuối phần triển lãm */
         .khu-thong-diep {
             background-color: #EBF0E4;
             border-top: 1px solid #DFE5D7;
@@ -182,7 +185,6 @@
             text-align: right;
         }
 
-        /* Thanh nhạc nền */
         .khu-nhac-nen {
             padding-top: 18px;
             padding-bottom: 0px;
@@ -214,7 +216,7 @@
                     <td class="ten-thuong-hieu">PIXEL GALLERY</td>
                     <td class="menu-link">
                         <a href="index.html">Sảnh chính</a>
-                        <a href="trienlam.html">Triển lãm</a>
+                        <a href="trien-lam.html">Triển lãm</a>
                         <a href="luu-but.html">Lưu bút</a>
                     </td>
                     <td style="text-align: right;">
@@ -265,7 +267,11 @@
                                 <table class="bang-bo-cuc">
                                     <tr>
                                         <td>ROOM 01 &middot; NATURE</td>
-                                        <td style="text-align: right;"><a href="phongthiennhien.html" class="nut-mui-ten">&#8599;</a></td>
+                                        <td style="text-align: right;">
+                                            <form action="phongthiennhien.html" method="get">
+                                                <input type="submit" value="Xem phòng" class="nut-xem-phong">
+                                            </form>
+                                        </td>
                                     </tr>
                                 </table>
                             </div>
@@ -281,7 +287,11 @@
                                 <table class="bang-bo-cuc">
                                     <tr>
                                         <td>ROOM 02 &middot; FUTURE</td>
-                                        <td style="text-align: right;"><a href="phongcyberpunk.html" class="nut-mui-ten">&#8599;</a></td>
+                                        <td style="text-align: right;">
+                                            <form action="phongcyberpunk.html" method="get">
+                                                <input type="submit" value="Xem phòng" class="nut-xem-phong">
+                                            </form>
+                                        </td>
                                     </tr>
                                 </table>
                             </div>
@@ -297,7 +307,11 @@
                                 <table class="bang-bo-cuc">
                                     <tr>
                                         <td>ROOM 03 &middot; MEMORY</td>
-                                        <td style="text-align: right;"><a href="phongkyuctuoitho.html" class="nut-mui-ten">&#8599;</a></td>
+                                        <td style="text-align: right;">
+                                            <form action="phongkyuctuoitho.html" method="get">
+                                                <input type="submit" value="Xem phòng" class="nut-xem-phong">
+                                            </form>
+                                        </td>
                                     </tr>
                                 </table>
                             </div>
