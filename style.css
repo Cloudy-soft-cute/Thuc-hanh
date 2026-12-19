@@ -6,7 +6,6 @@ body {
     padding: 0px;
 }
 
-/* Thanh điều hướng phía trên */
 .thanh-dau {
     background-color: #F6F7F2;
     border-bottom: 1px solid #E2E6DC;
@@ -14,7 +13,6 @@ body {
     padding-bottom: 16px;
 }
 
-/* Khung căn giữa nội dung */
 .khung-giua {
     width: 1000px;
     margin-top: 0px;
@@ -66,7 +64,6 @@ body {
     padding-left: 14px;
 }
 
-/* Phần đầu phòng */
 .dau-phong {
     background-color: #F6F7F2;
     border-bottom: 1px solid #E2E6DC;
@@ -122,7 +119,6 @@ body {
     text-align: right;
 }
 
-/* Khung trích dẫn của phòng */
 .khu-trich-dan {
     background-color: #F2F4EC;
     border-bottom: 1px solid #E2E6DC;
@@ -161,7 +157,6 @@ body {
     margin-bottom: 0px;
 }
 
-/* Khu vực trưng bày 3 bức tranh thẳng hàng */
 .khu-tranh {
     background-color: #EBF0E4;
     padding-top: 40px;
@@ -219,7 +214,8 @@ body {
 }
 
 .nut-cau-chuyen {
-    display: inline-block;
+    display: block;
+    text-align: center;
     background-color: #EBF0E4;
     color: #164A32;
     text-decoration: none;
@@ -238,7 +234,6 @@ body {
     color: #FFFFFF;
 }
 
-/* Khung xem câu chuyện */
 .khu-cau-chuyen {
     background-color: #F6F7F2;
     padding-top: 32px;
@@ -285,7 +280,6 @@ body {
 }
 
 .nut-quay-lai {
-    display: inline-block;
     background-color: #FFFFFF;
     color: #141A16;
     text-decoration: none;
